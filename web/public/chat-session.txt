@@ -1,0 +1,40 @@
+$ eql chat
+
+   =   eql  Research session  ·  local
+  /demo  ·  /fit  ·  /team  ·  /help  ·  /exit
+  Saved locally after each turn. Type / and press Tab for commands.
+
+  #new · offline · 0 tokens · $0.00 API · 0.0s
+  › /fit 4 2 6 16 32
+  eql · 1
+  y = 3x² - 5x + 4 · 2 extra checks · Next 54
+  ▁▁▂▄█   min 2   max 32   n=5
+  /details 1  Expand result
+
+  #1 · offline · 0 tokens · $0.00 API · 0.0s
+  › /details
+  eql · 1
+  y = 3x² - 5x + 4 · 2 extra checks · Next 54
+  ▁▁▂▄█   min 2   max 32   n=5
+  x=0 observed 4 predicted 4
+  x=1 observed 2 predicted 2
+  x=2 observed 6 predicted 6
+  x=3 observed 16 predicted 16
+  x=4 observed 32 predicted 32
+
+  #1 · offline · 0 tokens · $0.00 API · 0.0s
+  › /fit 4 2 6 17 32
+  eql · 2
+  y = 3x² - 5x + 4 Rejected at x=3. Expected 16, observed 17.
+  ▁▁▂▅█   min 2   max 32   n=5
+  /details 2  Expand result
+
+  #1 · offline · 0 tokens · $0.00 API · 0.0s
+  › /history
+  1  /fit 4 2 6 16 32
+     y = 3x² - 5x + 4 · 2 extra checks · Next 54
+  2  /fit 4 2 6 17 32
+     y = 3x² - 5x + 4 Rejected at x=3. Expected 16, observed 17.
+
+  #1 · offline · 0 tokens · $0.00 API · 0.0s
+  › /exit

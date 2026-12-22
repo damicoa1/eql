@@ -1,0 +1,15 @@
+objects,checks,split
+10,45,train
+25,300,train
+50,1225,train
+100,4950,train
+125,7750,train
+150,11175,train
+175,15225,train
+200,19900,train
+250,31125,train
+300,44850,train
+400,79800,test
+500,124750,test
+800,319600,test
+1000,499500,test

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Visual lab · eql</title>
+<style>__STYLE__</style>
+</head>
+<body>
+<header><div class="wrap">
+  <svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
+    <g fill="none" stroke="currentColor" stroke-width="1.6">
+      <ellipse cx="16" cy="16" rx="7" ry="15" transform="rotate(45 16 16)"/>
+      <ellipse cx="16" cy="16" rx="7" ry="15" transform="rotate(-45 16 16)"/>
+    </g><circle cx="16" cy="16" r="2.6" fill="currentColor"/>
+  </svg>
+  <strong>eql</strong><span class="crumb">/</span> Visual lab
+  <div class="push"></div>
+  <span id="session">Local session</span>
+  <button id="save" title="Save offline replay" aria-label="Save offline replay" disabled><i data-icon="save"></i><span>Save replay</span></button>
+  <button id="exit" class="icon" title="End local session" aria-label="End local session"><i data-icon="exit"></i></button>
+</div></header>
+<main class="wrap">
+  <div id="warning" role="alert" hidden><span></span><button id="retry">Retry</button></div>
+  <div class="intro">
+    <div><h1 id="title">Opening lab…</h1><p id="subtitle" aria-live="polite">Reading the notebook</p></div>
+    <button class="primary" id="reveal" disabled title="Available after the last check"><i data-icon="eye"></i> Reveal universe</button>
+  </div>
+  <div class="workspace">
+    <section class="stage">
+      <div class="toolbar">
+        <div class="group" id="views" role="group" aria-label="Chart view">
+          <button data-view="phase" aria-pressed="true">Phase space</button>
+          <button data-view="x" aria-pressed="false">Position</button>
+          <button data-view="v" aria-pressed="false">Velocity</button>
+        </div>
+        <div class="group" id="tableViews" hidden role="group" aria-label="Regression view">
+          <button data-view="fit" aria-pressed="true">Fitted law</button>
+          <button data-view="errors" aria-pressed="false">Residuals</button>
+        </div>
+        <strong id="plotTitle" hidden>Measurements</strong>
+        <select id="path" aria-label="Trajectory" hidden></select>
+        <span id="badge"></span>
+      </div>
+      <div class="viewport"><canvas id="chart" role="img" aria-label="Waiting for measurements"></canvas></div>
+      <div class="legend" id="legend"></div>
+      <div class="track" id="track" hidden>
+        <button id="motion" class="icon" aria-label="Pause motion" title="Pause motion"></button>
+        <div class="rail"><div id="interval"></div><div id="particle"></div></div>
+        <span id="location"></span>
+      </div>
+      <div class="transport">
+        <button id="play" class="primary icon" aria-label="Play" title="Play (Space)" disabled><i data-icon="play"></i></button>
+        <button id="back" class="icon" title="Previous measurement (←)" aria-label="Previous measurement" disabled><i data-icon="back"></i></button>
+        <button id="next" class="icon" title="Next measurement (→)" aria-label="Next measurement" disabled><i data-icon="next"></i></button>
+        <div id="timeline" role="group" aria-label="Measurement history"></div>
+        <span id="position"></span>
+        <select id="speed" aria-label="Playback speed"><option>0.5×</option><option selected>1×</option><option>2×</option><option>4×</option></select>
+      </div>
+    </section>
+    <aside>
+      <section class="result">
+        <div class="row"><h2 id="lawLabel">Candidate laws</h2><span id="status"></span></div>
+        <div id="law" class="math">…</div>
+        <p id="note"></p>
+        <div id="metrics" hidden></div>
+      </section>
+      <section class="records">
+        <div class="tabs" role="group" aria-label="Evidence">
+          <button id="experiments" disabled aria-pressed="true">Experiments <b>0</b></button>
+          <button id="checks" aria-pressed="false" disabled>Checks <b>0</b></button>
+        </div>
+        <div id="list"></div>
+        <div id="detail"></div>
+      </section>
+    </aside>
+  </div>
+  <footer><span id="caption"></span><span id="budget"></span></footer>
+</main>
+<dialog id="comparison" aria-labelledby="compareTitle">
+  <div class="row"><span id="family"></span><button id="dismiss" class="icon" aria-label="Close"><i data-icon="close"></i></button></div>
+  <h2 id="compareTitle"></h2>
+  <p>Inferred law</p><div id="learned" class="math"></div>
+  <p>Simulator law</p><div id="hiddenLaw" class="math"></div>
+  <p id="verdict"></p>
+</dialog>
+<script nonce="__NONCE__">
+"use strict";
+const SNAPSHOT = __SNAPSHOT__;
+__APP__
+</script>
+</body>
+</html>

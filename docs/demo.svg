@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 368" width="920" role="img" aria-labelledby="title desc">
+  <title id="title">eql demo, offline</title>
+  <desc id="desc">Each of five hidden rules passes all ten unseen tests after four extra readings across the experiment.</desc>
+  <style>
+    text{font:18px ui-monospace,SFMono-Regular,Consolas,monospace;fill:#f3f6f6}
+    .mint{fill:#7af5be}.dim{fill:#a4b1bd;font-size:16px}
+    @keyframes reveal{from{opacity:0}to{opacity:1}}
+    @media (prefers-reduced-motion:no-preference){.case{animation:reveal .35s both;animation-delay:var(--delay)}}
+  </style>
+  <rect width="920" height="368" rx="16" fill="#0b1014"/>
+  <path stroke="#29343a" d="M0 66H920M32 297H888"/>
+  <text x="32" y="41"><tspan class="mint">$ </tspan>./eql demo</text>
+  <text x="885" y="41" class="dim" text-anchor="end">HIDDEN EQUATIONS  /  OFFLINE</text>
+  <g class="dim"><text x="32" y="104" class="dim">SIMULATED RULE</text><text x="353" y="104" class="dim">EQUATION</text><text x="560" y="104" class="dim">EXTRA (x, y)</text><text x="812" y="104" class="dim">UNSEEN</text></g>
+  <g class="case" style="--delay:.2s"><text x="32" y="143">Signed response<tspan x="353">3x</tspan><tspan x="560">(−2, −6)</tspan><tspan x="812" class="mint">10/10</tspan></text></g>
+  <g class="case" style="--delay:.5s"><text x="32" y="175">Magnitude response<tspan x="353">3|x|</tspan><tspan x="560">(−2, 6)</tspan><tspan x="812" class="mint">10/10</tspan></text></g>
+  <g class="case" style="--delay:.8s"><text x="32" y="207">Quadratic<tspan x="353">x²</tspan><tspan x="560">(−1, 1)</tspan><tspan x="812" class="mint">10/10</tspan></text></g>
+  <g class="case" style="--delay:1.1s"><text x="32" y="239">Signed quadratic<tspan x="353">x|x|</tspan><tspan x="560">(−1, −1)</tspan><tspan x="812" class="mint">10/10</tspan></text></g>
+  <g class="case" style="--delay:1.4s"><text x="32" y="271">Cubic<tspan x="353">x³</tspan><tspan x="560">none</tspan><tspan x="812" class="mint">10/10</tspan></text></g>
+  <text x="32" y="338" class="case" style="--delay:1.7s"><tspan class="mint">3/5 → 5/5 cases passed</tspan><tspan x="353">4 extra measurements</tspan></text>
+</svg>

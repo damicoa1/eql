@@ -1,0 +1,4 @@
+interface:
+  display_name: "eql"
+  short_description: "Search papers, evolve candidates and test claims"
+  default_prompt: "Use $eql to check a proposed result against earlier papers and explain the closest match."

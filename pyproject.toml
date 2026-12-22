@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eql-cli"
+version = "1.0.0"
+description = "An open-source scientific discovery framework for local, reproducible experiments"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Anthony D'Amico"}]
+keywords = ["scientific-discovery", "reproducible-research", "symbolic-regression"]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.urls]
+Homepage = "https://eql.sh"
+Repository = "https://github.com/damicoa1/eql"
+Documentation = "https://eql.sh/docs"
+Issues = "https://github.com/damicoa1/eql/issues"
+
+[project.optional-dependencies]
+tables = ["openpyxl", "defusedxml", "pyarrow"]
+cloud = ["boto3", "google-cloud-storage", "google-cloud-bigquery"]
+databases = ["psycopg[binary]", "pymysql"]
+
+[project.scripts]
+eql = "eql_cli:main"
+
+[tool.setuptools]
+packages = ["eql_cli"]
+package-dir = {eql_cli = ".agents/skills/eql"}
+include-package-data = false
+
+[tool.setuptools.package-data]
+eql_cli = ["SKILL.md", "agents/openai.yaml", "scripts/*.py", "scripts/*.rs", "scripts/*.lean", "scripts/visual/*.html", "scripts/visual/*.js", "scripts/visual/*.css"]

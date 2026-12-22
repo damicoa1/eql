@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+type: software
+title: "eql: A local framework for scientific discovery"
+message: "If you use eql in your research, please cite this software and record the version and experiment settings."
+authors:
+  - family-names: "D'Amico"
+    given-names: Anthony
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/damicoa1/eql"
+url: "https://eql.sh"
+keywords:
+  - scientific discovery
+  - reproducible research
+  - symbolic regression
